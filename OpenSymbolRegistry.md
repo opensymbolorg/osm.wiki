@@ -26,13 +26,15 @@ OpenSymbolRegistry
     }
    }
 }
-
-vote("OSM.")
+---
+vote()
 register()
-assetsCount() 
+update()
+assetsCount()
 lookupAddress()
+lookup("OSM")
 lookup("OSM.Omni")
-
+---
 event Registered()
 event DataUpdated()
 }
