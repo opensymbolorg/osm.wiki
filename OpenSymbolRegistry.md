@@ -30,7 +30,7 @@ OpenSymbolRegistry
 }
 ---
 register()
-lookup("OSM")  #  lookup("OSM.Omni")
+lookup()  #  lookup("OSM") or lookup("OSM.Omni")
 vote()
 update()
 symbolsCount()
