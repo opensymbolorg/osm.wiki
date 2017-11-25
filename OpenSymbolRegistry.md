@@ -37,6 +37,6 @@ lookup("OSM")
 lookup("OSM.Omni")
 ---
 event Registered()
-event DataUpdated()
+event Updated()
 }
 ```
