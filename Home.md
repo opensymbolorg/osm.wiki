@@ -1,6 +1,6 @@
 Welcome to the osm wiki!
 
 
-[OpenSymbolRegistry]
+[[OpenSymbolRegistry]]
 
-[OpenSymbolToken]
+[[OpenSymbolToken]]
