@@ -32,6 +32,7 @@ OpenSymbolRegistry
 vote()
 register()
 update()
+symbolsCount()
 assetsCount()
 lookupAddress()
 lookup("OSM")
