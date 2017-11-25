@@ -22,16 +22,13 @@ OpenSymbolRegistry
    }
 }
 
-vote(“OSM.OpenSymbol.eth”)
+vote("OSM")
 register()
-unregister()         # when do we unregister?
-transfer()
 assetsCount() 
 lookupAddress()
-lookupSymbol()
+lookup("OSM")
 
 event Registered()
-event Unregistered()
 event DataUpdated()
 }
 ```
