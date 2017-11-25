@@ -29,14 +29,13 @@ OpenSymbolRegistry
    }
 }
 ---
-vote()
 register()
+lookup("OSM")  #  lookup("OSM.Omni")
+vote()
 update()
 symbolsCount()
 assetsCount()
 lookupAddress()
-lookup("OSM")
-lookup("OSM.Omni")
 ---
 event Registered()
 event Updated()
