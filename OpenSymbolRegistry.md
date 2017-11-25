@@ -7,8 +7,9 @@ OpenSymbolRegistry
   assetsIndex: {0: "OSM.OpenSymbol", 1: "BTC.BitcoinCore", 2: "ETH.Ethereum"},
   assets: {
     "OSM.OpenSymbol": {
-       symbol: “OSM”,      name: “Open Symbol token”,
-       decimal: 16,
+       symbol: “OSM”,      
+       name: “Open Symbol token”,
+       decimal: 8,
        address: 0x88888,
        platform: "Ethereum",
        votes: 12,
