@@ -11,7 +11,8 @@ OpenSymbolRegistry
        decimal: 16,
        address: 0x88888,
        platform: "Ethereum",
-       votes: 12
+       votes: 12,
+       owner: 0x1111
      },
     { symbol: "BTC" }, { symbol: "ETH" }
   }
