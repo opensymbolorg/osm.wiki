@@ -23,16 +23,16 @@ User redeem free token
 
 User sends a 0ETH transaction to OpenSymbolToken contract, default callable `function()` that receive any balances.
 
-if msg.value transaction value is zero
+- Check if user has redeemed `redeemed[msg.sender]`, increment both redeemed and balance.
 
-if msg.value is greater than zero, and actual rate will be calculated from total redeemed amount
+- When msg.value is greater than zero, and actual rate will be calculated from total redeemed amount
 
-0: free
-1: 10000
-10: 1000
-100: 100
-else: 10
+- 0: free
+- 1: 10000
+- 10: 1000
+- 100: 100
+- else: 10
 
 
- - Check if user has redeemed redeemed[msg.sender]
+ 
  - 
