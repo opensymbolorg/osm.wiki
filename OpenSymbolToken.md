@@ -18,8 +18,8 @@ balanceOf(addr)
 
 ```
 
-User redeem free token
-### 
+### User redeem free token
+ 
 
 User sends a 0ETH transaction to OpenSymbolToken contract, default callable `function()` that receive any balances.
 
