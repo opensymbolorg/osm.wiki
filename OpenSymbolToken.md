@@ -26,7 +26,7 @@ balanceOf(addr)
 
 ### User redeem token
 
-User sends a 0ETH transaction to OpenSymbolToken contract, default callable `function()` that receive any balances.
+User sends a 0ETH transaction to `OpenSymbolToken` contract, default callable `function()` that receive any balances.
 
 - Check if user has redeemed in `redeemed[msg.sender]`, increment both redeemed and balance.
 
